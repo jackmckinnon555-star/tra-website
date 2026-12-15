@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Track Record Assets</title>
+<meta name="description" content="Meet the team behind Track Record Assets. 29 years of hands-on multifamily investing, 21 realized exits, and operational discipline for accredited investors.">
+<link rel="canonical" href="https://tra-website.pages.dev/about.html">
+<meta property="og:title" content="About Us: Houston Multifamily Operators | Track Record Assets">
+<meta property="og:description" content="Meet the team behind Track Record Assets. 29 years of hands-on multifamily investing, 21 realized exits, and operational discipline for accredited investors.">
+<meta property="og:image" content="https://tra-website.pages.dev/images/og-default.jpg">
+<meta property="og:url" content="https://tra-website.pages.dev/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Track Record Assets">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Us: Houston Multifamily Operators | Track Record Assets">
+<meta name="twitter:description" content="Meet the team behind Track Record Assets. 29 years of hands-on multifamily investing, 21 realized exits, and operational discipline for accredited investors.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Track Record Assets","url":"https://tra-website.pages.dev","description":"Disciplined multifamily investing with margin-of-safety discipline for accredited investors.","foundingDate":"1997","founders":[{"@type":"Person","name":"Emery"},{"@type":"Person","name":"Alex Casey"}],"address":{"@type":"PostalAddress","addressLocality":"Houston","addressRegion":"TX","addressCountry":"US"},"sameAs":["https://www.linkedin.com/company/trackrecordassets","https://www.instagram.com/trackrecordassets/","https://www.youtube.com/@trackrecordassets","https://x.com/TRAinvesting"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Tokens ── */
+:root {
+  --bg: #F6F4EF;
+  --surface: #EEEBE3;
+  --text: #121212;
+  --text-secondary: #3D3D3D;
+  --accent: #0B2A4A;
+  --accent-hover: #143B63;
+  --gold: #C7A35A;
+  --border: #E3DED6;
+  --white: #FFFFFF;
+
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans: 'Source Sans 3', 'Segoe UI', sans-serif;
+
+  --h1: clamp(2.75rem, 5vw, 4rem);
+  --h2: clamp(2rem, 3.5vw, 2.75rem);
+  --h3: clamp(1.35rem, 2vw, 1.6rem);
+  --body: clamp(1rem, 1.1vw, 1.19rem);
+  --small: 0.8125rem;
+
+  --section-py: clamp(3rem, 6vw, 6rem);
+  --container: 1240px;
+  --gutter: 24px;
+  --radius: 8px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  font-size: var(--body);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+/* ── Typography ── */
+h1, h2, h3, h4 { font-family: var(--serif); }
+h1 { font-size: var(--h1); font-weight: 300; font-style: italic; line-height: 1.05; letter-spacing: -0.01em; }
+h2 { font-size: var(--h2); font-weight: 300; font-style: italic; line-height: 1.15; }
+h3 { font-size: var(--h3); font-weight: 400; line-height: 1.25; }
+p { max-width: 68ch; }
+
+/* ── Eyebrow ── */
+.eyebrow {
+  font-family: var(--sans);
+  font-size: var(--small);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+.eyebrow::before { content: ''; }
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  padding: 0.95rem 1.75rem;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+  text-decoration: none;
+  line-height: 1;
+}
+.btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.btn--primary {
+  background: var(--accent);
+  color: var(--white);
+  border-color: var(--accent);
+}
+.btn--primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+.btn--outline {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255,255,255,0.5);
+}
+.btn--outline:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--white);
+}
+.btn--outline-dark {
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.btn--outline-dark:hover {
+  background: var(--accent);
+  color: var(--white);
+}
+.btn--gold {
+  background: var(--gold);
+  color: var(--accent);
+  border-color: var(--gold);
+  font-weight: 600;
+}
+.btn--gold:hover {
+  background: #d4b06a;
+  border-color: #d4b06a;
+}
+.btn svg { width: 16px; height: 16px; }
+
+/* ── Pullquote ── */
+.pullquote {
+  border-left: 3px solid var(--gold);
+  padding: 1.25rem 0 1.25rem 1.5rem;
+  margin: 2rem 0;
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--text);
+  max-width: 55ch;
+}
+
+/* ── UTILITY BAR ── */
+.nav-utility { background: #071E36; height: 36px; display: flex; align-items: center; transition: opacity 0.3s, transform 0.3s; }
+.nav-utility.hidden { opacity: 0; transform: translateY(-100%); pointer-events: none; height: 0; overflow: hidden; }
+.nav-utility__inner { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); width: 100%; display: flex; justify-content: space-between; align-items: center; }
+.nav-utility__label { font-family: var(--sans); font-size: 11px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; }
+.nav-utility__cta { display: inline-flex; align-items: center; gap: 6px; font-family: var(--sans); font-size: 12px; font-weight: 600; color: #071E36; background: var(--gold); padding: 6px 18px; border-radius: 100px; letter-spacing: 0.02em; transition: background 0.2s; text-decoration: none; }
+.nav-utility__cta:hover { background: #d4b06a; }
+
+/* ── MAIN NAV ── */
+.nav { position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); transition: box-shadow 0.3s; }
+.nav.scrolled { box-shadow: 0 1px 12px rgba(0,0,0,0.04); background: rgba(246,244,239,0.75); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.nav__logo { display: flex; flex-direction: column; line-height: 1; gap: 4px; text-decoration: none; }
+.nav__logo-line1 { font-family: 'Playfair Display', var(--serif); font-size: 24px; font-weight: 700; font-style: normal; color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase; }
+.nav__logo-line2 { font-family: var(--sans); font-size: 11px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.28em; }
+.nav__links { display: flex; align-items: center; gap: 2rem; }
+.nav__link { font-size: 14px; font-weight: 400; color: var(--text-secondary); transition: color 0.2s; position: relative; }
+.nav__link:hover { color: var(--accent); }
+.nav__link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1.5px; background: var(--gold); transition: width 0.25s; }
+.nav__link:hover::after { width: 100%; }
+.nav__link--active { color: var(--accent); }
+.nav__link--active::after { width: 100%; }
+.nav__scroll-cta { display: none; font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--accent); background: var(--gold); padding: 8px 20px; border-radius: 100px; letter-spacing: 0.02em; transition: background 0.2s, opacity 0.3s; text-decoration: none; white-space: nowrap; opacity: 0; }
+.nav__scroll-cta:hover { background: #d4b06a; }
+.nav.scrolled .nav__scroll-cta { display: inline-flex; align-items: center; gap: 6px; opacity: 1; }
+
+/* Mobile nav */
+.nav__toggle { display: none; background: none; border: none; cursor: pointer; padding: 10px; }
+.nav__toggle span { display: block; width: 24px; height: 2px; background: var(--text); margin: 5px 0; transition: transform 0.3s, opacity 0.3s; }
+  .nav__toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav__toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav__toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ══════════════════════════════════════
+   HERO
+   ══════════════════════════════════════ */
+.hero {
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero__bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(11,42,74,0.92) 0%, rgba(11,42,74,0.78) 50%, rgba(11,42,74,0.65) 100%);
+}
+.hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  padding: clamp(4rem, 8vw, 6rem) 0;
+}
+.hero__content .eyebrow { color: var(--gold); }
+.hero__content h1 {
+  color: var(--white);
+  margin: 0.75rem 0 1.25rem;
+}
+.hero__subtitle {
+  color: rgba(255,255,255,0.85);
+  font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+  line-height: 1.65;
+  margin-bottom: 2rem;
+  max-width: 55ch;
+}
+
+/* ══════════════════════════════════════
+   CONTENT SECTIONS
+   ══════════════════════════════════════ */
+.content-section {
+  padding: var(--section-py) 0;
+}
+.content-section--surface {
+  background: var(--surface);
+}
+.content-section--navy {
+  background: var(--accent);
+}
+.section-header {
+  margin-bottom: 3rem;
+}
+.section-header--center {
+  text-align: center;
+}
+.section-header--center p {
+  margin-left: auto;
+  margin-right: auto;
+}
+.section-header h2 { margin-bottom: 0.75rem; }
+.section-header p {
+  color: var(--text-secondary);
+  max-width: 60ch;
+}
+
+/* Mission grid */
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+.mission-grid p {
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+/* ══════════════════════════════════════
+   LIFESTYLE BANNER
+   ══════════════════════════════════════ */
+.lifestyle-banner {
+  position: relative;
+  overflow: hidden;
+}
+.lifestyle-banner img {
+  width: 100%;
+  aspect-ratio: 21/9;
+  max-height: 400px;
+  object-fit: cover;
+  object-fit: cover;
+  display: block;
+}
+.lifestyle-banner-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(11,42,74,0.9) 0%, rgba(11,42,74,0.3) 60%, transparent 100%);
+  padding: 60px 48px 40px;
+}
+.lifestyle-banner-overlay .eyebrow {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.lifestyle-banner-overlay h2 {
+  font-family: var(--serif);
+  color: #fff;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 300;
+  font-style: italic;
+  max-width: 600px;
+  line-height: 1.15;
+}
+
+/* ══════════════════════════════════════
+   TEAM
+   ══════════════════════════════════════ */
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.team-card {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+}
+.team-card__photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  aspect-ratio: 3/4;
+}
+.team-card__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: filter 0.5s ease;
+}
+.team-card:hover .team-card__photo img { filter: grayscale(0%); }
+.team-card__info h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 0.35rem;
+}
+.team-card__role {
+  font-size: var(--small);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  margin-bottom: 1.25rem;
+}
+.team-card__bio {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 0.75rem;
+}
+.team-card__video { margin-top: 1.25rem; border-radius: var(--radius); overflow: hidden; }
+.team-card__video video { width: 100%; display: block; border-radius: var(--radius); }
+.team-card__video-link {
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.team-card__video-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* ══════════════════════════════════════
+   COMMUNITY GRID
+   ══════════════════════════════════════ */
+.community-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 32px;
+}
+.community-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  display: block;
+  border-radius: var(--radius);
+  filter: grayscale(20%);
+  transition: filter 0.4s;
+}
+.community-card:hover img { filter: grayscale(0%); }
+.community-card p {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--text-secondary);
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ══════════════════════════════════════
+   VALUES
+   ══════════════════════════════════════ */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.value-card {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+.value-card__icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.value-card__icon svg {
+  width: 24px;
+  height: 24px;
+  stroke: var(--gold);
+  fill: none;
+  stroke-width: 1.5;
+}
+.value-card h4 {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  margin-bottom: 0.75rem;
+}
+.value-card p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin: 0 auto;
+}
+
+/* ══════════════════════════════════════
+   MEDIA / PRESS
+   ══════════════════════════════════════ */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.media-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: box-shadow 0.3s, transform 0.2s;
+  cursor: pointer;
+}
+.media-card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  transform: translateY(-2px);
+}
+.media-card__watch {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+.media-card:hover .media-card__watch { text-decoration: underline; }
+.media-card__outlet {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+.media-card__featuring {
+  font-size: var(--small);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.media-card__featuring strong {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .media-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .media-grid { grid-template-columns: 1fr; }
+}
+
+/* CTA band */
+.cta-band {
+  background: var(--gold);
+  padding: var(--section-py) 0;
+}
+.cta-band__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.cta-band h2 { margin-bottom: 1rem; color: var(--accent); }
+.cta-band .eyebrow { color: var(--accent); }
+.cta-band p { color: var(--accent); margin-bottom: 0; }
+.cta-band__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+.cta-band__actions .btn { min-width: 260px; justify-content: center; }
+.cta-band__actions .btn--primary {
+  background: var(--accent);
+  color: var(--white);
+  border-color: var(--accent);
+}
+.cta-band__actions .btn--primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+.cta-band__note {
+  font-size: var(--small);
+  color: rgba(11,42,74,0.7);
+  text-align: right;
+  max-width: 300px;
+}
+
+/* ══════════════════════════════════════
+   FOOTER
+   ══════════════════════════════════════ */
+.footer {
+  background: var(--accent);
+  padding: 4rem 0 0;
+}
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.footer__brand-name {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+.footer__brand-name span { color: var(--gold); }
+.footer__brand p {
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-width: 300px;
+}
+.footer h4 {
+  font-family: var(--sans);
+  font-size: var(--small);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin-bottom: 1.25rem;
+}
+.footer__links li { margin-bottom: 0.6rem; }
+.footer__links a {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+.footer__links a:hover { color: var(--white); }
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+.footer__disclaimer {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.75rem;
+  line-height: 1.65;
+  max-width: 700px;
+}
+.footer__copy {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE
+   ══════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .mission-grid { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+  .team-card { grid-template-columns: 200px 1fr; gap: 2rem; }
+  .footer__grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+}
+
+@media (max-width: 768px) {
+  .nav__inner { height: 60px; }
+  .nav__links {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--accent);
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    gap: 0;
+    overflow-y: auto;
+    z-index: 99;
+  }
+  .nav__links.active { display: flex; }
+  .nav__toggle { display: flex; align-items: center; justify-content: center; }
+  .nav__toggle span { background: var(--text); transition: transform 0.3s, opacity 0.3s; }
+  .nav__link {
+    padding: 14px 0;
+    color: rgba(255,255,255,0.85);
+    font-size: 1.05rem;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    letter-spacing: 0.01em;
+  }
+  .nav__link:hover, .nav__link--active { color: var(--gold); }
+  .nav__link::after { display: none; }
+  .nav__scroll-cta {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+    opacity: 1 !important;
+    margin-top: 1.5rem;
+    background: var(--gold);
+    color: var(--accent);
+    padding: 14px 28px;
+    border-radius: 100px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+  }
+  .nav-utility { display: none; }
+
+  .hero { min-height: 40vh; }
+  .team-card { grid-template-columns: 1fr; text-align: center; }
+  .team-card__photo { max-width: 220px; margin: 0 auto; }
+  .community-grid { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: 1fr; }
+  .lifestyle-banner img { aspect-ratio: 16/9; }
+  .lifestyle-banner-overlay { padding: 40px 24px 28px; }
+
+  .cta-band__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .cta-band__actions { align-items: center; }
+  .cta-band__note { text-align: center; margin: 0 auto; }
+
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .footer__links a { padding: 12px 0; display: inline-block; }
+  .footer__bottom { flex-direction: column; }
+  .footer__social a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 12px; }
+  .footer__copy { white-space: normal; }
+}
+
+@media (max-width: 480px) {
+  :root { --gutter: 16px; }
+  .hero__content { padding: 3rem 0; }
+  .cta-band__actions .btn { min-width: unset; width: 100%; }
+  .footer__grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+.accredited-link { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+</style>
+<!-- HubSpot Tracking -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/24405170.js"></script>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="icon" type="image/x-icon" href="images/favicon.svg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-62GW3FY1KW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-62GW3FY1KW');
+</script>
+</head>
+<body>
+
+<!-- ════════════════════════════════════
+     NAV
+     ════════════════════════════════════ -->
+<!-- UTILITY BAR -->
+<div class="nav-utility" role="banner">
+  <div class="nav-utility__inner">
+    <span class="nav-utility__label">Exclusively for <a href="https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors" target="_blank" rel="noopener" class="accredited-link">Accredited Investors</a></span>
+    <a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener" class="nav-utility__cta">Book a Strategy Call &rarr;</a>
+  </div>
+</div>
+
+<!-- MAIN NAV -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Track Record Assets Home">
+      <span class="nav__logo-line1">Track Record</span>
+      <span class="nav__logo-line2">Assets</span>
+    </a>
+    <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="document.querySelector('.nav__links').classList.toggle('active'); this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='false' ? 'true' : 'false')">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav__links">
+      <a href="strategy.html" class="nav__link">Strategy</a>
+      <a href="track-record.html" class="nav__link">Track Record</a>
+      <a href="about.html" class="nav__link">About</a>
+      <a href="videos.html" class="nav__link">Videos</a>
+      <a href="resources.html" class="nav__link">Resources</a>
+      <a href="blog.html" class="nav__link">Blog</a>
+      <a href="faq.html" class="nav__link">FAQ</a>
+      <a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener" class="nav__scroll-cta">Book a Call &rarr;</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════
+     HERO
+     ════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero__bg">
+    <img src="images/stock/community-event.jpg" alt="Luxury apartment building facade in golden sunset light" loading="eager">
+  </div>
+  <div class="container">
+    <div class="hero__content">
+      <p class="eyebrow">About Us</p>
+      <h1>Who we are and how we operate.</h1>
+      <p class="hero__subtitle">Operators first. We focus on disciplined multifamily investing with hands-on execution, transparent communication, and a commitment to upgrading workforce housing communities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════
+     MISSION & FOCUS
+     ════════════════════════════════════ -->
+<section class="content-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Mission &amp; Focus</p>
+      <h2>Upgrading workforce housing. Building long-term value.</h2>
+    </div>
+
+    <div class="mission-grid">
+      <div>
+        <p>Track Record Assets was founded with a clear focus: acquire, improve, and operate workforce housing communities through a disciplined, process-driven approach. We believe that multifamily housing is a foundational asset class, and that the greatest opportunities for value creation exist in communities where operational improvements and capital investment can make a measurable difference in both property performance and resident quality of life.</p>
+
+        <p>Our investment philosophy is built on three pillars: buy right, finance right, and operate right. This framework is designed to create margin of safety in every acquisition through disciplined entry pricing, conservative debt structures, and in-house operational control. We do not rely on aggressive assumptions or speculative growth projections to make an investment work.</p>
+
+        <p>We believe the best way to serve our investors is through transparency, consistent execution, and accountability. Every decision we make is informed by data, grounded in process, and communicated openly to the investors who trust us with their capital.</p>
+      </div>
+      <div>
+        <p>Our focus on workforce housing is intentional from an investment perspective. Class B and C multifamily properties serve a demographic with historically stable demand. Working families who need affordable housing. By investing in targeted upgrades. Unit renovations, amenity improvements, and operational efficiency. We aim to drive rent premiums, reduce vacancy, and increase net operating income, which may contribute to long-term asset value for investors.</p>
+
+        <p>The communities we target are often in markets experiencing strong employment and population growth. We evaluate supply dynamics, submarket rent comparisons, and demographic trends to identify properties where our value-add approach may be well supported by local market fundamentals.</p>
+
+        <div class="pullquote">We invest with the conviction that better housing and strong investment returns are not competing objectives. Upgrading communities and creating value for investors can work together.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════
+     LIFESTYLE BANNER
+     ════════════════════════════════════ -->
+<section class="lifestyle-banner" aria-label="Community lifestyle">
+  <img src="images/stock/friends-outdoors.jpg" alt="Beautifully renovated kitchen with island seating and pendant lighting" loading="lazy">
+  <div class="lifestyle-banner-overlay">
+    <p class="eyebrow">Community &amp; Lifestyle</p>
+    <h2>Upgrading housing, building community</h2>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════
+     LEADERSHIP
+     ════════════════════════════════════ -->
+<section class="content-section content-section--surface">
+  <div class="container">
+    <div class="section-header section-header--center">
+      <p class="eyebrow">Leadership</p>
+      <h2>Operators first. Investors always informed.</h2>
+      <p>Our leadership team brings hands-on experience across multifamily acquisition, operations, and capital markets. Focused on disciplined execution and transparent communication.</p>
+    </div>
+
+    <p class="team-summary" style="text-align: center; max-width: 40rem; margin: 0 auto;">Our team brings hands-on experience in multifamily acquisition, property operations, investor relations and marketing.</p>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════
+     MEDIA & PRESS
+     ════════════════════════════════════ -->
+
+
+<!-- ════════════════════════════════════
+     VALUES — Compact Strip
+     ════════════════════════════════════ -->
+<section class="content-section" style="padding-top:0">
+  <div class="container">
+    <div class="values-grid">
+      <div class="value-card">
+        <h4>Transparency</h4>
+        <p>Clear, honest communication about performance and the decisions being made with investor capital.</p>
+      </div>
+      <div class="value-card">
+        <h4>Discipline</h4>
+        <p>A consistent, repeatable process for every acquisition and financing decision. We don't chase deals that fail our criteria.</p>
+      </div>
+      <div class="value-card">
+        <h4>Operational Control</h4>
+        <p>In-house property management with KPI-driven cadence. We manage properties directly because control matters.</p>
+      </div>
+      <div class="value-card">
+        <h4>Investor Alignment</h4>
+        <p>We invest alongside our investors and structure partnerships designed to align incentives at every level.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════
+     CTA BAND
+     ════════════════════════════════════ -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band__inner">
+      <div>
+        <p class="eyebrow">Start Here</p>
+        <h2>21 successful exits. 450+ investors. Your turn.</h2>
+        <p>Schedule a strategy call to walk through case studies, our operating process, and explore whether our approach aligns with your investment goals.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener" class="btn btn--primary">Book a Strategy Call <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="contact.html#dealflow" class="btn btn--outline">Join the Deal Flow List</a>
+        <p class="cta-band__note">For <a href="https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors" target="_blank" rel="noopener" class="accredited-link">accredited investors</a>. We recommend consulting your advisors before investing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <p class="footer__brand-name">Track Record Assets</p>
+        <p>Disciplined multifamily investing focused on margin of safety, conservative financing, and hands-on operational control. For accredited investors.</p>
+        <div class="footer__social" style="display:flex;gap:16px;margin-top:16px;"><a href="https://www.linkedin.com/company/trackrecordassets" target="_blank" rel="noopener" aria-label="LinkedIn" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://www.instagram.com/trackrecordassets/" target="_blank" rel="noopener" aria-label="Instagram" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.facebook.com/trackrecordassets" target="_blank" rel="noopener" aria-label="Facebook" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.youtube.com/@trackrecordassets" target="_blank" rel="noopener" aria-label="YouTube" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://x.com/TRAinvesting" target="_blank" rel="noopener" aria-label="X" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.tiktok.com/@trackrecordassets" target="_blank" rel="noopener" aria-label="TikTok" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="strategy.html">Investment Strategy</a></li>
+          <li><a href="track-record.html">Track Record</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul class="footer__links">
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="resources.html">Market Notes</a></li>
+          <li><a href="videos.html">Video Library</a></li>
+          <li><a href="contact.html#dealflow">Deal Flow List</a></li>
+          <li><a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener">Book a Call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul class="footer__links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="disclaimers.html">Disclaimers</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__disclaimer">This website is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any security. Investments in real estate are speculative and involve substantial risk, including possible loss of principal. Past performance is not indicative of future results. All investments are available exclusively to <a href="https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors" target="_blank" rel="noopener" class="accredited-link">accredited investors</a> as defined by the U.S. Securities and Exchange Commission. Prospective investors should consult with their own legal, tax, and financial advisors before investing. Track Record Assets cannot guarantee any specific investment outcome.</p>
+      <p class="footer__copy">&copy; 2026 Track Record Assets. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const nav = document.getElementById('nav');
+  let ticking = false;
+  window.addEventListener('scroll', function(){
+    if (!ticking) {
+      window.requestAnimationFrame(function(){
+        nav.classList.toggle("scrolled", window.scrollY > 10); var ub = document.querySelector(".nav-utility"); if(ub) ub.classList.toggle("hidden", window.scrollY > 60);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+})();
+</script>
+
+<!-- Cloudflare Web Analytics -->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e5316e9cce3545b1ac4608ab40ba1c0d"}'></script>
+</body>
+</html>

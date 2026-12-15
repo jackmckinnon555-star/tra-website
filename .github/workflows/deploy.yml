@@ -1,0 +1,46 @@
+name: Deploy TRA Website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check required files
+        run: |
+          for f in index.html strategy.html track-record.html about.html videos.html blog.html resources.html contact.html faq.html learnmore.html privacy.html terms.html disclaimers.html 404.html robots.txt sitemap.xml _headers _redirects; do
+            [ ! -f "$f" ] && echo "MISSING: $f" && exit 1
+          done
+          echo "All files present"
+
+      - name: Check HubSpot tracking
+        run: |
+          for f in *.html; do
+            grep -q "hs-scripts.com/24405170" "$f" || { echo "Missing HubSpot: $f"; exit 1; }
+          done
+          echo "HubSpot on all pages"
+
+      - name: Check no legacy references
+        run: |
+          grep -r "design-2\|squarespace-cdn\|TODO\|FIXME" *.html && exit 1 || echo "Clean"
+
+  deploy-production:
+    name: Deploy to Cloudflare Pages
+    needs: validate
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy . --project-name=tra-website --branch=main --commit-dirty=true

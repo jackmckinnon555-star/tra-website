@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Role of Conservative Debt in Multifamily Investing | Track Record Assets</title>
+<meta name="description" content="Why conservative debt structures matter in multifamily real estate, the risks of floating-rate bridge loans, and how financing strategy affects investor outcomes.">
+<link rel="canonical" href="https://tra-website.pages.dev/blog-conservative-debt.html">
+<meta property="og:title" content="The Role of Conservative Debt in Multifamily Investing">
+<meta property="og:description" content="Why conservative debt structures matter in multifamily real estate, the risks of floating-rate bridge loans, and how financing strategy affects investor outcomes.">
+<meta property="og:image" content="https://tra-website.pages.dev/images/og-default.jpg">
+<meta property="og:url" content="https://tra-website.pages.dev/blog-conservative-debt.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Track Record Assets">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Role of Conservative Debt in Multifamily Investing">
+<meta name="twitter:description" content="Why conservative debt structures matter in multifamily real estate, the risks of floating-rate bridge loans, and how financing strategy affects investor outcomes.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"The Role of Conservative Debt in Multifamily Investing","description":"Why conservative debt structures matter in multifamily real estate, the risks of floating-rate bridge loans, and how financing strategy affects investor outcomes.","url":"https://tra-website.pages.dev/blog-conservative-debt.html","publisher":{"@type":"Organization","name":"Track Record Assets","url":"https://tra-website.pages.dev"},"author":{"@type":"Organization","name":"Track Record Assets"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://tra-website.pages.dev/blog-conservative-debt.html"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Tokens ── */
+:root {
+  --bg: #F6F4EF;
+  --surface: #EEEBE3;
+  --text: #121212;
+  --text-secondary: #3D3D3D;
+  --accent: #0B2A4A;
+  --accent-hover: #143B63;
+  --gold: #C7A35A;
+  --border: #E3DED6;
+  --white: #FFFFFF;
+
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans: 'Source Sans 3', 'Segoe UI', sans-serif;
+
+  --h1: clamp(2.75rem, 5vw, 4rem);
+  --h2: clamp(2rem, 3.5vw, 2.75rem);
+  --h3: clamp(1.35rem, 2vw, 1.6rem);
+  --body: clamp(1rem, 1.1vw, 1.19rem);
+  --small: 0.8125rem;
+
+  --section-py: clamp(3rem, 6vw, 6rem);
+  --container: 1240px;
+  --gutter: 24px;
+  --radius: 8px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  font-size: var(--body);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+/* ── Typography ── */
+h1, h2, h3, h4 { font-family: var(--serif); }
+h1 { font-size: var(--h1); font-weight: 300; font-style: italic; line-height: 1.05; letter-spacing: -0.01em; }
+h2 { font-size: var(--h2); font-weight: 300; font-style: italic; line-height: 1.15; }
+h3 { font-size: var(--h3); font-weight: 400; line-height: 1.25; }
+p { max-width: 68ch; }
+
+/* ── Eyebrow ── */
+.eyebrow {
+  font-family: var(--sans);
+  font-size: var(--small);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+.eyebrow::before { content: ''; }
+.eyebrow--white { color: var(--gold); }
+.eyebrow--dark { color: var(--gold); }
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  padding: 0.95rem 1.75rem;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+  text-decoration: none;
+  line-height: 1;
+}
+.btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.btn--primary {
+  background: var(--accent);
+  color: var(--white);
+  border-color: var(--accent);
+}
+.btn--primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+.btn--outline {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255,255,255,0.5);
+}
+.btn--outline:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--white);
+}
+.btn--outline-dark {
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.btn--outline-dark:hover {
+  background: var(--accent);
+  color: var(--white);
+}
+.btn--gold {
+  background: var(--gold);
+  color: var(--accent);
+  border-color: var(--gold);
+  font-weight: 600;
+}
+.btn--gold:hover {
+  background: #d4b06a;
+  border-color: #d4b06a;
+}
+.btn svg { width: 16px; height: 16px; }
+
+/* ── UTILITY BAR ── */
+.nav-utility { background: #071E36; height: 36px; display: flex; align-items: center; transition: opacity 0.3s, transform 0.3s; }
+.nav-utility.hidden { opacity: 0; transform: translateY(-100%); pointer-events: none; height: 0; overflow: hidden; }
+.nav-utility__inner { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); width: 100%; display: flex; justify-content: space-between; align-items: center; }
+.nav-utility__label { font-family: var(--sans); font-size: 11px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; }
+.nav-utility__cta { display: inline-flex; align-items: center; gap: 6px; font-family: var(--sans); font-size: 12px; font-weight: 600; color: #071E36; background: var(--gold); padding: 6px 18px; border-radius: 100px; letter-spacing: 0.02em; transition: background 0.2s; text-decoration: none; }
+.nav-utility__cta:hover { background: #d4b06a; }
+
+/* ── MAIN NAV ── */
+.nav { position: sticky; top: 0; z-index: 100; background: var(--bg); border-bottom: 1px solid var(--border); transition: box-shadow 0.3s; }
+.nav.scrolled { box-shadow: 0 1px 12px rgba(0,0,0,0.04); background: rgba(246,244,239,0.75); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.nav__logo { display: flex; flex-direction: column; line-height: 1; gap: 4px; text-decoration: none; }
+.nav__logo-line1 { font-family: 'Playfair Display', var(--serif); font-size: 24px; font-weight: 700; font-style: normal; color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase; }
+.nav__logo-line2 { font-family: var(--sans); font-size: 11px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.28em; }
+.nav__links { display: flex; align-items: center; gap: 2rem; }
+.nav__link { font-size: 14px; font-weight: 400; color: var(--text-secondary); transition: color 0.2s; position: relative; }
+.nav__link:hover { color: var(--accent); }
+.nav__link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1.5px; background: var(--gold); transition: width 0.25s; }
+.nav__link:hover::after { width: 100%; }
+.nav__link--active { color: var(--accent); }
+.nav__link--active::after { width: 100%; }
+.nav__scroll-cta { display: none; font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--accent); background: var(--gold); padding: 8px 20px; border-radius: 100px; letter-spacing: 0.02em; transition: background 0.2s, opacity 0.3s; text-decoration: none; white-space: nowrap; opacity: 0; }
+.nav__scroll-cta:hover { background: #d4b06a; }
+.nav.scrolled .nav__scroll-cta { display: inline-flex; align-items: center; gap: 6px; opacity: 1; }
+
+/* Mobile nav */
+.nav__toggle { display: none; background: none; border: none; cursor: pointer; padding: 10px; }
+.nav__toggle span { display: block; width: 24px; height: 2px; background: var(--text); margin: 5px 0; transition: transform 0.3s, opacity 0.3s; }
+  .nav__toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav__toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav__toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── CTA Band ── */
+.cta-band {
+  background: var(--gold);
+  padding: var(--section-py) 0;
+}
+.cta-band__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.cta-band h2 { margin-bottom: 1rem; color: var(--accent); }
+.cta-band .eyebrow { color: var(--accent); }
+.cta-band p {
+  color: var(--accent);
+  margin-bottom: 0;
+}
+.cta-band__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+.cta-band__actions .btn { min-width: 260px; justify-content: center; }
+.cta-band__actions .btn--primary {
+  background: var(--accent);
+  color: var(--white);
+  border-color: var(--accent);
+}
+.cta-band__actions .btn--primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+.cta-band__actions .btn--outline-dark {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.cta-band__actions .btn--outline-dark:hover {
+  background: var(--accent);
+  color: var(--white);
+}
+.cta-band__note {
+  font-size: var(--small);
+  color: rgba(11,42,74,0.7);
+  text-align: right;
+  max-width: 300px;
+}
+
+/* ── Footer ── */
+.footer {
+  background: var(--accent);
+  padding: 4rem 0 0;
+}
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.footer__brand-name {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+.footer__brand-name span { color: var(--gold); }
+.footer__brand p {
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-width: 300px;
+}
+.footer h4 {
+  font-family: var(--sans);
+  font-size: var(--small);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin-bottom: 1.25rem;
+}
+.footer__links li {
+  margin-bottom: 0.6rem;
+}
+.footer__links a {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+.footer__links a:hover { color: var(--white); }
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+.footer__disclaimer {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.75rem;
+  line-height: 1.65;
+  max-width: 700px;
+}
+.footer__copy {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+/* ── Article Styles ── */
+.article-hero { background: var(--accent); padding: clamp(3rem, 6vw, 5rem) 0; }
+.article-hero h1 { color: var(--white); max-width: 720px; font-size: var(--h1); }
+.article-hero__meta { color: rgba(255,255,255,0.5); font-size: 0.9rem; margin-top: 1rem; }
+.article-hero__tag { background: var(--gold); color: var(--accent); font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.06em; display: inline-block; margin-bottom: 1rem; }
+.article-body { padding: var(--section-py) 0; }
+.article-body__inner { max-width: 720px; margin: 0 auto; }
+.article-body h2 { margin: 2.5rem 0 1rem; }
+.article-body h3 { margin: 2rem 0 0.75rem; }
+.article-body p { margin-bottom: 1.25rem; color: var(--text-secondary); }
+.article-body ul, .article-body ol { margin: 0 0 1.5rem 1.5rem; color: var(--text-secondary); }
+.article-body li { margin-bottom: 0.5rem; }
+.article-body blockquote { border-left: 3px solid var(--gold); padding-left: 1.5rem; margin: 2rem 0; font-style: italic; color: var(--text-secondary); }
+.article-body__disclaimer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--text-secondary); font-style: italic; }
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .footer__grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+}
+
+@media (max-width: 768px) {
+  .nav__inner { height: 60px; }
+  .nav__links {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--accent);
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    gap: 0;
+    overflow-y: auto;
+    z-index: 99;
+  }
+  .nav__links.active { display: flex; }
+  .nav__toggle { display: flex; align-items: center; justify-content: center; }
+  .nav__toggle span { background: var(--text); transition: transform 0.3s, opacity 0.3s; }
+  .nav__link {
+    padding: 14px 0;
+    color: rgba(255,255,255,0.85);
+    font-size: 1.05rem;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    letter-spacing: 0.01em;
+  }
+  .nav__link:hover, .nav__link--active { color: var(--gold); }
+  .nav__link::after { display: none; }
+  .nav__scroll-cta {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+    opacity: 1 !important;
+    margin-top: 1.5rem;
+    background: var(--gold);
+    color: var(--accent);
+    padding: 14px 28px;
+    border-radius: 100px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+  }
+  .nav-utility { display: none; }
+
+  .cta-band__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .cta-band__actions { align-items: center; }
+  .cta-band__note { text-align: center; margin: 0 auto; }
+
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .footer__links a { padding: 12px 0; display: inline-block; }
+  .footer__bottom { flex-direction: column; }
+  .footer__social a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 12px; }
+  .footer__copy { white-space: normal; }
+}
+
+@media (max-width: 480px) {
+  :root { --gutter: 16px; }
+  .cta-band__actions .btn { min-width: unset; width: 100%; }
+  .footer__grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+.accredited-link { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+</style>
+<!-- HubSpot Tracking -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/24405170.js"></script>
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="icon" type="image/x-icon" href="images/favicon.svg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-62GW3FY1KW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-62GW3FY1KW');
+</script>
+</head>
+<body>
+
+<!-- UTILITY BAR -->
+<div class="nav-utility" role="banner">
+  <div class="nav-utility__inner">
+    <span class="nav-utility__label">Exclusively for <a href="https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors" target="_blank" rel="noopener" class="accredited-link">Accredited Investors</a></span>
+    <a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener" class="nav-utility__cta">Book a Strategy Call &rarr;</a>
+  </div>
+</div>
+
+<!-- MAIN NAV -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Track Record Assets Home">
+      <span class="nav__logo-line1">Track Record</span>
+      <span class="nav__logo-line2">Assets</span>
+    </a>
+    <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="document.querySelector('.nav__links').classList.toggle('active'); this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='false' ? 'true' : 'false')">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav__links">
+      <a href="strategy.html" class="nav__link">Strategy</a>
+      <a href="track-record.html" class="nav__link">Track Record</a>
+      <a href="about.html" class="nav__link">About</a>
+      <a href="videos.html" class="nav__link">Videos</a>
+      <a href="resources.html" class="nav__link">Resources</a>
+      <a href="blog.html" class="nav__link nav__link--active">Blog</a>
+      <a href="faq.html" class="nav__link">FAQ</a>
+      <a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener" class="nav__scroll-cta">Book a Call &rarr;</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ARTICLE HERO -->
+<section class="article-hero">
+  <div class="container">
+    <span class="article-hero__tag">Finance</span>
+    <h1>The Role of Conservative Debt in Multifamily Investing</h1>
+    <p class="article-hero__meta">February 2026</p>
+  </div>
+</section>
+
+<!-- ARTICLE BODY -->
+<section class="article-body">
+  <div class="container">
+    <div class="article-body__inner">
+
+      <p>In multifamily real estate, the conversation often centers on purchase price, rent growth, and exit assumptions. These are important, but there is another variable that can determine whether an investment succeeds or struggles, and it receives far less attention than it deserves: the debt structure. How a deal is financed has a direct and sometimes decisive impact on its risk profile, cash flow stability, and long-term outcome.</p>
+
+      <p>At Track Record Assets, we consider debt selection to be as important as property selection. Our preference for conservative financing is not a marketing talking point. It is a core operating principle that shapes how we structure every acquisition.</p>
+
+      <h2>Why Debt Structure Matters</h2>
+
+      <p>Real estate is a leveraged asset class. Most multifamily acquisitions are financed with a combination of investor equity and mortgage debt, with the debt typically representing the majority of the capital stack. This means that the terms of the loan, particularly the interest rate type, the loan term, the amortization schedule, and the maturity date, have an outsized influence on the investment's performance.</p>
+
+      <p>Consider two identical properties purchased at the same price with the same operating expenses and revenue. If one is financed with a long-term fixed-rate loan and the other with a short-term floating-rate bridge loan, their risk profiles are fundamentally different. The first has predictable debt service costs for the life of the loan. The second is exposed to interest rate movements that the operator cannot control.</p>
+
+      <p>This is not a theoretical distinction. It is a difference that has had real consequences for real operators and their investors, particularly in recent years.</p>
+
+      <h2>Lessons from the 2022-2023 Rate Environment</h2>
+
+      <p>The period from 2022 through 2023 provided a stark reminder of what can happen when debt is not structured conservatively. During the preceding low-rate environment, many multifamily operators financed acquisitions with floating-rate bridge loans. These loans offered lower initial interest rates and the flexibility to execute value-add business plans on shorter timelines. On paper, the math worked.</p>
+
+      <p>Then interest rates rose rapidly. The Federal Reserve implemented one of the fastest rate-hiking cycles in decades, and operators holding floating-rate debt saw their monthly interest expenses increase dramatically, in some cases doubling or more. Properties that were performing well operationally suddenly faced cash flow shortfalls because the debt service had grown faster than revenue.</p>
+
+      <p>The consequences were significant across the industry:</p>
+
+      <ul>
+        <li><strong>Capital calls and cash flow interruptions.</strong> Some operators had to ask investors for additional capital to cover debt service shortfalls, or suspended distributions entirely.</li>
+        <li><strong>Forced sales.</strong> Operators who could not refinance their maturing bridge loans or meet margin requirements were forced to sell properties at unfavorable prices.</li>
+        <li><strong>Loan defaults and foreclosures.</strong> In the most severe cases, properties were lost to lenders entirely, wiping out investor equity.</li>
+      </ul>
+
+      <p>These outcomes were not caused by bad properties or weak markets. They were caused by debt structures that left no margin for error when conditions changed. This is exactly the kind of scenario that conservative financing aims to prevent.</p>
+
+      <h2>Our Approach to Financing</h2>
+
+      <p>At Track Record Assets, we prefer long-term, fixed-rate debt for our acquisitions. This preference is rooted in several principles:</p>
+
+      <h3>Predictability Over Optimization</h3>
+
+      <p>A fixed-rate loan means we know exactly what our debt service will be for the duration of the loan term. This predictability allows us to underwrite with greater confidence and to project cash flows without guessing where interest rates will be in two, three, or five years. We may sacrifice some potential upside compared to a floating-rate structure in a falling-rate environment, but we believe that trade-off is worth making for the stability it provides.</p>
+
+      <h3>Longer Loan Terms</h3>
+
+      <p>We seek loan terms that align with our anticipated hold period. Short-term loans create refinancing risk: if the loan matures at a time when credit markets are tight or property values have declined, the options for refinancing may be limited and expensive. Longer loan terms aim to reduce the likelihood that we will be forced to make a financing decision under unfavorable conditions.</p>
+
+      <h3>Conservative Leverage</h3>
+
+      <p>The amount of debt relative to the property's value, known as the loan-to-value ratio, is another critical factor. Higher leverage amplifies both gains and losses. We aim to size our loans at levels that maintain a meaningful equity cushion, which provides a buffer if property values fluctuate. This approach is intended to ensure that even in a downturn, the property retains equity value above the loan balance.</p>
+
+      <h3>Debt Service Coverage</h3>
+
+      <p>We underwrite our deals to maintain healthy debt service coverage ratios, meaning the property's net operating income meaningfully exceeds the required debt payments. This cushion is designed to absorb temporary setbacks in occupancy, collections, or operating expenses without triggering a cash flow crisis.</p>
+
+      <blockquote>We prefer stability and long-duration thinking in our financing. Debt discipline may not be the most exciting part of multifamily investing, but we believe it may be one of the most important.</blockquote>
+
+      <h2>How Debt Affects Investor Returns</h2>
+
+      <p>Some investors may wonder whether conservative debt limits returns. The honest answer is that in a best-case scenario, higher leverage and floating-rate debt can produce higher equity returns. But investing is not about optimizing for best-case scenarios alone. It is about managing the full range of outcomes, including the downside.</p>
+
+      <p>Conservative debt may produce more moderate projected returns in benign market conditions, but it aims to provide greater protection when conditions deteriorate. For investors who prioritize capital preservation alongside growth, we believe this approach aligns well with their objectives.</p>
+
+      <p>It is also worth noting that the historical record of the 2022-2023 period suggests that many of the operators who used aggressive debt structures and projected higher returns on paper ultimately delivered significantly worse actual outcomes than those who took a more conservative path. Past performance is not indicative of future results, but the lessons from that period are instructive.</p>
+
+      <h2>The Connection to Our Broader Framework</h2>
+
+      <p>Financing is the second pillar of our three-part operating framework: buy right, finance right, operate right. Each pillar reinforces the others. Disciplined entry pricing means we are not starting from a position where aggressive debt is needed to make the numbers work. Conservative financing means we have stable cash flows to support long-term operational improvements. And hands-on operations mean we are positioned to execute the business plan without being forced into short-term decisions by debt pressure.</p>
+
+      <p>When all three elements work together, they aim to create a margin of safety that is embedded in the investment from day one, not something that depends on market conditions cooperating perfectly.</p>
+
+      <h2>Learn More on a Strategy Call</h2>
+
+      <p>The specifics of how we structure financing on individual deals, including loan terms, rate structures, and how those decisions affect projected investor returns, are topics we discuss in detail on strategy calls. If you are an <a href="https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors" target="_blank" rel="noopener" class="accredited-link">accredited investor</a> who wants to understand how our financing approach works in practice, we encourage you to schedule a conversation with our team.</p>
+
+      <div class="article-body__disclaimer">
+        <p>This article is for informational and educational purposes only. It does not constitute an offer to sell or a solicitation of an offer to buy any security. All investments involve risk, including possible loss of principal. Past performance is not indicative of future results. The discussion of market events and industry trends is based on publicly available information and general industry observations. Prospective investors should consult their own legal, tax, and financial advisors before making any investment decisions.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band__inner">
+      <div>
+        <p class="eyebrow">Ready to Learn More?</p>
+        <h2>Book a strategy call to discuss your investment goals.</h2>
+        <p>We'll walk through case studies and our operating process on the call.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener" class="btn btn--primary">Book a Strategy Call &rarr;</a>
+        <a href="contact.html#dealflow" class="btn btn--outline-dark">Join the Deal Flow List</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <p class="footer__brand-name">Track Record Assets</p>
+        <p>Disciplined multifamily investing focused on margin of safety, conservative financing, and hands-on operational control. For accredited investors.</p>
+        <div class="footer__social" style="display:flex;gap:16px;margin-top:16px;"><a href="https://www.linkedin.com/company/trackrecordassets" target="_blank" rel="noopener" aria-label="LinkedIn" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://www.instagram.com/trackrecordassets/" target="_blank" rel="noopener" aria-label="Instagram" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.facebook.com/trackrecordassets" target="_blank" rel="noopener" aria-label="Facebook" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.youtube.com/@trackrecordassets" target="_blank" rel="noopener" aria-label="YouTube" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://x.com/TRAinvesting" target="_blank" rel="noopener" aria-label="X" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.tiktok.com/@trackrecordassets" target="_blank" rel="noopener" aria-label="TikTok" style="color:rgba(255,255,255,0.5);transition:color 0.2s;"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="strategy.html">Investment Strategy</a></li>
+          <li><a href="track-record.html">Track Record</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul class="footer__links">
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="resources.html">Market Notes</a></li>
+          <li><a href="videos.html">Video Library</a></li>
+          <li><a href="contact.html#dealflow">Deal Flow List</a></li>
+          <li><a href="https://www.example.com/book-a-meeting" target="_blank" rel="noopener">Book a Call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul class="footer__links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="disclaimers.html">Disclaimers</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__disclaimer">This website is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any security. Investments in real estate are speculative and involve substantial risk, including possible loss of principal. Past performance is not indicative of future results. All investments are available exclusively to <a href="https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors" target="_blank" rel="noopener" class="accredited-link">accredited investors</a> as defined by the U.S. Securities and Exchange Commission. Prospective investors should consult with their own legal, tax, and financial advisors before investing. Track Record Assets cannot guarantee any specific investment outcome.</p>
+      <p class="footer__copy">&copy; 2026 Track Record Assets. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky Nav Shadow on Scroll -->
+<script>
+(function(){
+  const nav = document.getElementById('nav');
+  let ticking = false;
+  window.addEventListener('scroll', function(){
+    if (!ticking) {
+      window.requestAnimationFrame(function(){
+        nav.classList.toggle("scrolled", window.scrollY > 10); var ub = document.querySelector(".nav-utility"); if(ub) ub.classList.toggle("hidden", window.scrollY > 60);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+})();
+</script>
+
+<!-- Cloudflare Web Analytics -->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e5316e9cce3545b1ac4608ab40ba1c0d"}'></script>
+</body>
+</html>

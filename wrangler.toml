@@ -1,0 +1,10 @@
+# Cloudflare Pages — Track Record Assets
+# Deploy: wrangler pages deploy . --project-name=tra-website
+# Docs: https://developers.cloudflare.com/pages/
+
+name = "tra-website"
+compatibility_date = "2026-04-01"
+
+# Static site — no build step needed
+# All files served from project root
+# _headers and _redirects are processed by Cloudflare Pages automatically

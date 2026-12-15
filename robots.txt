@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tra-website.pages.dev/sitemap.xml

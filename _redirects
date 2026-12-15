@@ -1,0 +1,55 @@
+# =============================================================
+# 301 Redirect Map: Squarespace → New Static Site
+# Format: old-path    new-path    status-code
+# =============================================================
+
+# --- Core pages ---
+/index.html                /                     301
+/home                      /                     301
+
+# --- About / Team ---
+/team                      /about.html           301
+
+# --- Videos ---
+/videos-1                  /videos.html          301
+
+# --- Contact / Deal Flow ---
+/join-the-deal-flow-list   /contact.html         301
+
+# --- Property Listings → Track Record ---
+/northside-upgrade         /track-record.html    301
+
+# --- Legal Pages ---
+/terms-and-conditions      /terms.html           301
+/privacy-policy            /privacy.html         301
+/disclaimer                /disclaimers.html     301
+
+# --- Interactive Tools → Resources ---
+/cash-flow-calculator      /resources.html       301
+/simulation                /resources.html       301
+/renovation-simulation     /resources.html       301
+/graph                     /track-record.html    301
+
+# --- Investor Portal → Contact ---
+/passive-pockets           /contact.html         301
+
+# --- Squarespace Defaults → Homepage ---
+/cart                      /                     301
+
+# --- Blog Tag Pages → Blog Index ---
+/blog/tag/*                /blog.html            301
+
+# --- Blog Posts (individual) → Blog Index ---
+# Individual blog posts redirect to the blog index until
+# individual post pages are built on the new site.
+/blog/:slug                /blog.html            301
+
+# --- Event pages ---
+# /happy-hour is served automatically by Cloudflare Pages clean URLs (no rule needed)
+
+# --- Clean URL fallbacks ---
+# NOT NEEDED on Cloudflare Pages (automatic clean URLs)
+# Kept for Netlify compatibility: Netlify needs these, Cloudflare strips .html natively
+
+# --- Catch-all 404 (must be last) ---
+/*                         /404.html             404
